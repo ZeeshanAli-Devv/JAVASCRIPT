@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Practice</title>
+</head>
+<body>
+    
+    <script>
+
+        /*
+            1️⃣ Alert & Variables
+            👉 Ek program banao jo user ka name le (prompt se) aur alert me usko “Hello [name]!” likh kar dikhaye. 
+        */
+       
+        let user = prompt("Enter Your Name!")
+        alert(`Hello ${user}!`)
+        
+        /*
+            2️⃣ Data Types
+            👉 3 variable banao: ek string, ek number aur ek boolean.
+            Console me in sab ke type (typeof) print karo.
+        */
+
+        let name = "shan";
+        let age = 22
+        let isMarriage = false
+        console.log(typeof name, typeof age, typeof isMarriage);
+
+        /*
+            3️⃣ Concatenation
+            👉 2 variable banao: firstName aur lastName.
+            In dono ko mila kar ek line print karo:
+            "Hello, my name is Zeeshan Ali."
+        */
+       
+        const firstName = "Zeeshan"
+        const lastName = "Ali"
+        console.log(`Hello, my name is ${firstName} ${lastName}.`);
+        
+        /*
+            4️⃣ String Properties
+            👉 Ek string lo: "JavaScript is awesome!"
+            Uska:
+            length print karo
+            uppercase version print karo
+            slice(0,10) print karo
+        */
+
+        let str = "JavaScript is awesome!";
+        console.log(str.length);
+        console.log(str.toUpperCase());
+        console.log(str.slice(0,10));
+        
+        /*
+            5️⃣ Number Operations
+
+            👉 Do number lo aur:
+
+            addition
+
+            subtraction
+
+            multiplication
+
+            division
+            Console me sab print karo.
+        */
+
+        let firstNum = 4
+        let secondNum = 6
+        console.log(firstNum + secondNum)
+        console.log(firstNum - secondNum)
+        console.log(firstNum * secondNum)
+        console.log(firstNum / secondNum)
+
+        /*
+            6️⃣ Increment & Decrement
+            👉 Ek variable count = 10 lo
+            Use increment aur decrement karke 12 aur 9 tak value le jao, har step console me print karo.
+        */
+
+        let count = 10
+        console.log(count++); // 11
+        console.log(count++); // 12
+        console.log(count--); // 11
+        console.log(count--); // 10
+        console.log(count--); // 9
+        
+        /*
+            7️⃣ Function (Basic)
+            👉 Ek function banao sayHi() jo alert kare "Hi, welcome to JS world!"
+            Us function ko call karo.
+        */
+
+        function sayHi(){
+            alert("Hi, welcome to JS world!")
+        }
+        sayHi()
+
+        /*
+            8️⃣ Function (with Input & Return)
+
+            👉 Ek function banao addNumbers(num1, num2)
+            jo dono numbers ka sum return kare.
+            Us function ko call karke result console me print karo.
+        */
+
+        function addNumbers(num1, num2){
+            return num1 + num2
+        }
+
+        console.log(addNumbers(12, 44))
+
+        /*
+            9️⃣ Exercise (Logic Check)
+
+            👉 Ek function banao checkAge(age)
+            Agar age >= 18 ho to console me likhe “You are adult”
+            warna “You are minor”.
+        */
+
+        const checkAge = (age) => {
+            if(age >= 18 )
+            {
+                console.log("You are adult")   
+            }
+            else{
+                console.log("You are minor")
+            }
+        }
+
+        /*
+            🔟 BONUS: Mix Everything
+
+            👉 Ek small project banao:
+
+            User se name aur age lo (prompt se)
+
+            Ek function greetUser(name, age) banao
+
+            Agar age >= 18 → "Welcome [name], you can vote!"
+
+            Agar age < 18 → "Sorry [name], you are too young!"
+
+            Console me message print karo.
+        */
+
+        let userName = prompt("Enter Your Name")
+        let userAge  = Number( prompt("Enter Your Age"))
+
+        function greetUser(userName,userAge) {
+            if(userAge >= 18)
+            {
+                return `Welcome ${userName}, you can vote!`
+            }
+            else if(userAge < 18){
+
+                return `"Sorry ${userName}, you are too young`
+            
+            }
+        }
+
+        console.log(greetUser(userName, userAge))
+
+    </script>
+
+</body>
+</html>
